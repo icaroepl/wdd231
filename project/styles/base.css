@@ -1,0 +1,34 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: rgb(49, 48, 54);
+    color: white;
+}
+
+header,
+h1,
+h2,
+h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+body header {
+    background-color: blueviolet;
+    padding: 20px;
+    color: white;
+}
+
+body main {
+    padding: 2rem;
+    color: white;
+    background-color: rgb(32, 32, 32);
+}
+
+footer {
+    font-family: 'Inter', sans-serif;
+}
