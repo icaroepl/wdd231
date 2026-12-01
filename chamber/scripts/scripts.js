@@ -11,6 +11,9 @@ function displayItems(places) {
         const thephoto = document.createElement('img')
         thephoto.src = `images/${x.photo_url}`
         thephoto.alt = x.name
+        thephoto.width = 400
+        thephoto.height = 225
+        thephoto.decoding = "async"
         thecard.appendChild(thephoto)
         //build the title element
         const thetitle = document.createElement('h2')
