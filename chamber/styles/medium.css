@@ -1,0 +1,20 @@
+@media only screen and (min-width: 38rem) {
+
+    #allplaces div {
+        grid-template-areas:
+            "photograph name"
+            "photograph description"
+            "button location"
+            "button location";
+
+    }
+
+    #allplaces div img {
+        width: 300px;
+    }
+
+    #allplaces div img:hover {
+        box-shadow: 2px 2px 5px 1px rgba(255, 255, 255, 0.5);
+    }
+
+}
