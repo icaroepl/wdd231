@@ -1,4 +1,4 @@
-@media only screen and (min-width: 64rem) {
+@media only screen and (min-width: 64rem) and (hover: hover) and (pointer: fine) {
 
 
     #events {

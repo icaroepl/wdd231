@@ -13,6 +13,7 @@ function displayItems(places) {
         thephoto.alt = x.name
         thephoto.width = 400
         thephoto.height = 225
+        thephoto.loading = "lazy"
         thephoto.decoding = "async"
         thecard.appendChild(thephoto)
         //build the title element
