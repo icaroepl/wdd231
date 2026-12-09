@@ -342,6 +342,12 @@ label {
     padding: 10px;
 }
 
+#video-link {
+    display: block;
+    margin-top: 1rem;
+    color: var(--white);
+}
+
 /* FOOTER */
 footer {
     font-family: 'Inter', sans-serif;
