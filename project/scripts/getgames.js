@@ -54,10 +54,17 @@ export function displayItems(games) {
     })
 }
 
-export async function getGames() {
+let Promise = null;
+
+async function fetchGames() {
     const response = await fetch('data/games.json');
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return await response.json();
+}
+
+export function getGames() {
+    if (!Promise) Promise = fetchGames();
+    return Promise;
 }
 
 async function findModals() {
