@@ -34,5 +34,4 @@ function displayItems(places) {
         showHere.appendChild(thecard)
     })
 }
-
 displayItems(places)

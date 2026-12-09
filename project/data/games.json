@@ -1,0 +1,98 @@
+[
+    {
+        "name": "Shadow Vanguard",
+        "description": "Action-packed arena combat featuring combo-driven melee attacks, dash dodging, and boss encounters.",
+        "fullDescription": "Enter a dangerous arena where every battle tests your reflexes and combat skills. Master combo-driven melee attacks, dodge incoming strikes with quick dashes, and face powerful bosses that demand precise timing and strategy. Fight through increasingly challenging encounters and prove yourself as the ultimate warrior.",
+        "category": "Action"
+    },
+    {
+        "name": "Starlight Citadel",
+        "description": "Fast-paced action dungeon crawler combining nimble movement, elemental weapons, and hidden secrets.",
+        "fullDescription": "Explore a mysterious citadel filled with dangerous enemies, hidden passages, and ancient treasures. Use agile movement and powerful elemental weapons to overcome challenging encounters. Discover secret areas, master different combat abilities, and uncover the mysteries hidden within the dungeon.",
+        "category": "Action"
+    },
+    {
+        "name": "Iron Pulse Ops",
+        "description": "Tactical top-down shooter with destructible cover, quick reloads, and intense wave-based missions.",
+        "fullDescription": "Take command in an intense top-down tactical shooter where positioning and quick decisions make all the difference. Use destructible cover to your advantage, manage your ammunition, and reload at the right moment. Survive increasingly difficult enemy waves and adapt your tactics to stay alive.",
+        "category": "Action"
+    },
+    {
+        "name": "Chrono Lock",
+        "description": "Mind-bending puzzle game where you manipulate time loops and switches to unlock ancient chambers.",
+        "fullDescription": "Step into an ancient world of mysterious chambers and forgotten mechanisms. Manipulate time loops, activate switches, and experiment with cause and effect to solve increasingly complex puzzles. Every room introduces new challenges that require careful observation, logical thinking, and creative solutions.",
+        "category": "Puzzle"
+    },
+    {
+        "name": "Gridline Logic",
+        "description": "Clean minimalist logic puzzles that escalate from simple patterns to challenging multi-step grids.",
+        "fullDescription": "Challenge your mind with a collection of minimalist logic puzzles designed to test your reasoning skills. Start with simple patterns and gradually progress toward complex grids that require multiple steps and careful planning. Every puzzle offers a satisfying opportunity to think ahead and discover the correct solution.",
+        "category": "Puzzle"
+    },
+    {
+        "name": "Mirrorfall",
+        "description": "Light-refraction puzzle adventure where you angle prisms and portals to power dormant mechanisms.",
+        "fullDescription": "Explore a mysterious environment where light holds the key to unlocking forgotten secrets. Rotate mirrors, adjust prisms, and redirect beams through magical portals to activate ancient mechanisms. Experiment with different configurations and use your spatial reasoning to solve increasingly intricate puzzles.",
+        "category": "Puzzle"
+    },
+    {
+        "name": "Whispering Isles",
+        "description": "Explore floating islands, uncover forgotten ruins, and solve environmental mysteries at your own pace.",
+        "fullDescription": "Journey across a breathtaking world of floating islands filled with forgotten ruins and hidden wonders. Explore mysterious landscapes, investigate ancient structures, and solve environmental puzzles as you uncover the secrets of a lost civilization. Take your time, discover hidden paths, and enjoy an adventure shaped by exploration.",
+        "category": "Adventure"
+    },
+    {
+        "name": "Cinderwood Trail",
+        "description": "Story-driven wilderness expedition filled with camp upgrades, ancient landmarks, and branching paths.",
+        "fullDescription": "Embark on a wilderness expedition through an expansive and mysterious landscape. Build and upgrade your camp, discover ancient landmarks, and make decisions that shape your journey. Explore branching paths, uncover hidden stories, and see what lies beyond the next unexplored trail.",
+        "category": "Adventure"
+    },
+    {
+        "name": "Deep Current Quest",
+        "description": "Submarine exploration game focused on charting uncharted trenches, recovering relics, and surviving hazards.",
+        "fullDescription": "Dive into the depths of an unexplored ocean in a submarine expedition filled with mystery and danger. Chart unknown underwater trenches, recover valuable relics, and navigate hazardous environments. Manage your exploration carefully as you venture deeper into the darkness and discover what lies beneath the surface.",
+        "category": "Adventure"
+    },
+    {
+        "name": "Ore Tycoon Idle",
+        "description": "Mine rare resources, upgrade automated drills, and prestige your factory for exponential progress.",
+        "fullDescription": "Build a mining empire from the ground up by extracting valuable ores and expanding your industrial operations. Invest in automated drills, upgrade your production systems, and unlock increasingly rare resources. Reinvest your earnings, prestige your factory, and watch your mining operation grow into a powerful industrial empire.",
+        "category": "Clicker"
+    },
+    {
+        "name": "Potion Alchemy Clicker",
+        "description": "Brew magical elixirs, hire apprentice brewers, and unlock rare cauldrons to scale your shop.",
+        "fullDescription": "Start with a small potion shop and turn it into the most successful alchemy business in the kingdom. Brew magical elixirs, hire apprentice brewers, and unlock rare cauldrons to increase your production. Discover new recipes, improve your equipment, and automate your growing magical business.",
+        "category": "Clicker"
+    },
+    {
+        "name": "Astro Colony Tap",
+        "description": "Expand orbital stations, harvest solar energy, and automate supply drones across nearby moons.",
+        "fullDescription": "Build a thriving space colony across the solar system by expanding orbital stations and harvesting valuable solar energy. Deploy supply drones to automate resource collection across nearby moons. Upgrade your infrastructure, improve production efficiency, and transform a small outpost into an interconnected interplanetary network.",
+        "category": "Clicker"
+    },
+    {
+        "name": "Cyber Drift Arena",
+        "description": "Fast-paced neon arcade racing with tight drifting mechanics, time trials, and competitive tracks.",
+        "fullDescription": "Enter a futuristic racing arena illuminated by neon lights and push your driving skills to the limit. Master tight drifting mechanics, maintain your speed through sharp corners, and compete against the clock on challenging tracks. Improve your lap times and prove your skills in this high-speed arcade racing experience.",
+        "category": "Racing"
+    },
+    {
+        "name": "Apex Canyon Rally",
+        "description": "High-speed off-road racing across dusty switchbacks, wet hairpins, and unpredictable weather.",
+        "fullDescription": "Take on challenging off-road rally courses where every turn tests your driving precision. Race through dusty mountain roads, navigate slippery hairpins, and adapt to unpredictable weather conditions. Maintain control at high speeds, master difficult terrain, and push your vehicle to its limits to reach the finish line.",
+        "category": "Racing"
+    },
+    {
+        "name": "Street Hoops 3v3",
+        "description": "Quick arcade basketball matches focused on timing, trick shots, and fast-break teamwork.",
+        "fullDescription": "Hit the street courts for fast-paced three-on-three basketball action. Use precise timing, creative trick shots, and coordinated fast breaks to outplay your opponents. Make the most of every possession, defend your basket, and lead your team to victory in quick and exciting arcade matches.",
+        "category": "Sports"
+    },
+    {
+        "name": "Turbo Volley League",
+        "description": "Fast-reflex beach and court volleyball matches with power spikes, dives, and tournament brackets.",
+        "fullDescription": "Compete in exciting volleyball matches where quick reactions and perfect timing are essential. Perform powerful spikes, dive to save difficult shots, and work with your teammates to dominate the court. Progress through tournament brackets, face increasingly challenging opponents, and fight your way toward the championship.",
+        "category": "Sports"
+    }
+]

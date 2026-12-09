@@ -1,6 +1,5 @@
 const coursesContainer = document.querySelector("#courses-container");
 
-
 const courses = [
     {
         subject: 'CSE',

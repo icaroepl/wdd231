@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isotronic Games HUB</title>
+    <meta name="author" content="Icaro Lima">
+    <meta name="description" content="Game Hub contact page with a form to submit and contact information">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <!-- Styles and Scripts -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/info.js" defer></script>
+
+    <!-- Open Graph / Social Meta Tags -->
+    <meta property="og:title" content="Isotronic Games HUB contact page">
+    <meta property="og:description" content="Page with a form to submit and contact information">
+    <meta property="og:url" content="https://icaroepl.github.io/wdd231/project/contact.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Isotronic Games HUB">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="Isotronic Games Logo" width="70" height="70">
+        <h1>Isotronic Games HUB</h1>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="developers.html">Developers</a></li>
+                <li class="current"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false"></button>
+    </header>
+    <main>
+        <div class="form-div">
+            <section>
+                <h2>Write us a Message</h2>
+                <form method="GET" action="thankyou.html" class="main-form">
+                    <label>Full Name <input id="name-input" type="text" name="full" required autocomplete="name"
+                            title="Your full name"></label>
+                    <label>Email <input id="email-input" type="email" name="email" required autocomplete="email"
+                            title="Your email" placeholder="example@email.com"></label>
+                    <label>Subject<input id="subject" type="text" name="subject" required
+                            title="Message subject"></label>
+                    <label>Message<textarea id="description" title="The main message"
+                            name="description"></textarea></label>
+                    <button id="submit-button" type="submit">Send Information</button>
+                </form>
+            </section>
+            <section>
+                <h2>Contact Information</h2>
+                <br>
+                <p>Isotronic Games</p>
+                <br>
+                <p>email@gmail.com</p>
+                <br>
+                <p>+5527999111333</p>
+            </section>
+        </div>
+
+    </main>
+    <footer>
+        <div>
+            <p><strong>Isotronic Games HUB</strong></p>
+            <p>Brasil</p>
+            <p>Serra - ES</p>
+            <p>+55(27)999222333</p>
+        </div>
+        <ul id="lower-imgs">
+            <li>
+                <a href="https://github.com/icaroepl" target="_blank">
+                    <img src="images/github.svg" alt="GitHub" width="60" height="60">
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.linkedin.com/in/icaro-lima-82928239a/" target="_blank">
+                    <img src="images/linkedin.svg" alt="LinkedIn" width="60" height="60">
+                </a>
+            </li>
+        </ul>
+        <div>
+            <p>WDD 231 Final Project</p>
+            <p>Icaro Lima</p>
+            <p class="last-text">©<span id="currentyear"></span> Isotronic Game HUB</p>
+            <p id="lastmodified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>
