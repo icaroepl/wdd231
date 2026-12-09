@@ -181,6 +181,7 @@ main h1 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
+    min-height: 60rem;
 }
 
 .card {
@@ -197,6 +198,7 @@ main h1 {
     border-radius: 10px;
     max-width: 100%;
     width: 100%;
+    height: auto;
 }
 
 .text-div {

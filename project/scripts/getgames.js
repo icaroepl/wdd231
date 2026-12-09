@@ -16,6 +16,8 @@ export function displayItems(games) {
         thephoto.alt = "Game Cover Image"
         thephoto.loading = "lazy"
         thephoto.decoding = "async"
+        thephoto.width = 400
+        thephoto.height = 300
         thecard.appendChild(thephoto)
         //div for below the image
         const textdiv = document.createElement('div')
